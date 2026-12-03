@@ -1,6 +1,15 @@
 # ⚡ LAN SpeedTest Pro
 
-![Интерфейс LAN SpeedTest Pro](screenshot.png) ![Интерфейс LAN SpeedTest Pro](screenshot_result.png)
+<table>
+  <tr>
+    <td align="center"><b>Главное окно (режим ожидания)</b></td>
+    <td align="center"><b>Результат замера и график в реальном времени</b></td>
+  </tr>
+  <tr>
+    <td align="center"><img src="screenshot.png" width="380"></td>
+    <td align="center"><img src="screenshot_result.png" width="380"></td>
+  </tr>
+</table>
 
 Лёгкая утилита с графическим интерфейсом для точного измерения пропускной способности и задержки (Ping) внутри локальной сети (LAN) между двумя ПК.
 
